@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+pydantic
+python-multipart
+email-validator
+sqlalchemy
+pyodbc
+itsdangerous
+requests
+pwdlib
+pwdlib[argon2]
+fastapi_mail
